@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5665F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Corporate-Tax-Compliance-Reporting/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Corporate-Tax-Compliance-Reporting?style=flat-square" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Corporate-Tax-Compliance-Reporting/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Corporate-Tax-Compliance-Reporting?style=flat-square" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Corporate-Tax-Compliance-Reporting/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -63,81 +63,81 @@ Contributions welcome! Open a PR to add or update entries. Keep descriptions fac
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
-- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Workflow automation engine for orchestrating economic nexus threshold alerts, VIES/GSTIN taxpayer verification webhooks, and automated ERP-to-workpaper syncs.
 
-- **[PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)** [![GitHub stars](https://img.shields.io/github/stars/PaddlePaddle/PaddleOCR?style=social&color=white)](https://github.com/PaddlePaddle/PaddleOCR/stargazers)  
+- **[PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR)** [![GitHub_Stars](https://img.shields.io/github/stars/PaddlePaddle/PaddleOCR?style=social&color=white)](https://github.com/PaddlePaddle/PaddleOCR/stargazers)  
   Multilingual OCR toolkit for extracting tax registration IDs, HSN/SAC codes, and VAT/GST line-item amounts from scanned supplier invoices.
 
-- **[Apache Superset](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Enterprise-ready open-source BI workspace for building live nexus threshold trackers, effective tax rate (ETR) bridges, and multi-entity VAT/GST reconciliation dashboards.
 
-- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source relational spreadsheet-database workspace ideal for collaborative ASC 740 tax provision workpapers, transfer pricing matrices, and filing calendars.
 
-- **[Odoo (Accounting & Global Fiscal Localizations)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo (Accounting & Global Fiscal Localizations)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite featuring 100+ country-specific fiscal localizations, automated tax grids, SAF-T/PEPPOL e-invoicing, and multi-entity consolidation.
 
-- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Self-hosted BI and analytics platform for querying ERP tax ledgers, monitoring jurisdictional thresholds, and sharing audit-ready tax dashboards.
 
-- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   Self-hosted OCR document management system using Tesseract and ML auto-tagging to archive tax notices, exemption certificates, VAT invoices, and audit trails.
 
-- **[ERPNext (Frappe Accounting & Regional Tax Localizations)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (Frappe Accounting & Regional Tax Localizations)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Full-featured open-source ERP providing multi-company tax templates, automated Indian GST/TDS/TCS & e-waybill/e-invoice compliance, EU VAT MOSS, and auditable tax ledgers.
 
-- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   Open-source identity and access management for enforcing strict SSO and role-based access control over sensitive corporate tax filings and legal entity data.
 
-- **[OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF)** [![GitHub stars](https://img.shields.io/github/stars/ocrmypdf/OCRmyPDF?style=social&color=white)](https://github.com/ocrmypdf/OCRmyPDF/stargazers)  
+- **[OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF)** [![GitHub_Stars](https://img.shields.io/github/stars/ocrmypdf/OCRmyPDF?style=social&color=white)](https://github.com/ocrmypdf/OCRmyPDF/stargazers)  
   Adds searchable OCR text layers to scanned PDF tax returns, statutory notices, and exemption certificates for long-term compliance archiving.
 
-- **[dbt (Data Build Tool)](https://github.com/dbt-labs/dbt-core)** [![GitHub stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
+- **[dbt (Data Build Tool)](https://github.com/dbt-labs/dbt-core)** [![GitHub_Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
   Version-controlled, tested SQL transformation framework for reconciling ERP trial balances into auditable ASC 740 / IAS 12 tax provision workpapers.
 
-- **[Grist](https://github.com/gristlabs/grist-core)** [![GitHub stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
+- **[Grist](https://github.com/gristlabs/grist-core)** [![GitHub_Stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
   Open-source relational spreadsheet-database combining Python formulas with granular permissions for structured tax provision and CbCR workpapers.
 
-- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   Open-source invoicing, expense, and tax-rate management platform supporting multi-tax-rate line items, client tax IDs, and automated recurring billing.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Free, open-source online accounting software supporting compound tax rates, VAT/GST summaries, multi-currency reporting, and localized tax compliance apps.
 
-- **[Crater](https://github.com/crater-invoice/crater)** [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
+- **[Crater](https://github.com/crater-invoice/crater)** [![GitHub_Stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
   Self-hosted open-source invoicing and tax-reporting app with configurable compound taxes, multi-currency support, and detailed tax summary reports.
 
-- **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+- **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** [![GitHub_Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   Lightweight, modular open-source ERP with built-in multi-rate VAT/sales tax management, reverse-charge rules, tax payment tracking, and SAF-T/FEC audit exports.
 
-- **[Beancount](https://github.com/beancount/beancount)** [![GitHub stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
+- **[Beancount](https://github.com/beancount/beancount)** [![GitHub_Stars](https://img.shields.io/github/stars/beancount/beancount?style=social&color=white)](https://github.com/beancount/beancount/stargazers)  
   Plain-text, Git-versioned double-entry accounting system favored by technical controllers for deterministic, auditable tax workpapers and programmatic trial-balance verification.
 
-- **[hledger](https://github.com/simonmichael/hledger)** [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
+- **[hledger](https://github.com/simonmichael/hledger)** [![GitHub_Stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
   Fast, plain-text double-entry accounting tool for generating reproducible balance sheets, income statements, and tax-lot audit trails.
 
-- **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
+- **[Bigcapital](https://github.com/bigcapitalhq/bigcapital)** [![GitHub_Stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
   Open-source core accounting and financial reporting software with automated tax rate tracking, general ledger audit trails, and multi-currency support.
 
-- **[iDempiere](https://github.com/idempiere/idempiere)** [![GitHub stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers)  
+- **[iDempiere](https://github.com/idempiere/idempiere)** [![GitHub_Stars](https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white)](https://github.com/idempiere/idempiere/stargazers)  
   Enterprise-grade open-source ERP/CRM/SCM suite supporting multi-organization tax hierarchies, withholding tax rules, landed cost duties, and auditable financial statements.
 
-- **[Tax-Calculator (PSLmodels)](https://github.com/PSLmodels/Tax-Calculator)** [![GitHub stars](https://img.shields.io/github/stars/PSLmodels/Tax-Calculator?style=social&color=white)](https://github.com/PSLmodels/Tax-Calculator/stargazers)  
+- **[Tax-Calculator (PSLmodels)](https://github.com/PSLmodels/Tax-Calculator)** [![GitHub_Stars](https://img.shields.io/github/stars/PSLmodels/Tax-Calculator?style=social&color=white)](https://github.com/PSLmodels/Tax-Calculator/stargazers)  
   Open-source Python tax simulation and modeling engine enabling quantitative tax scenario testing, effective tax rate (ETR) modeling, and policy impact analysis.
 
-- **[Invopop (GOBL — Go Business Language)](https://github.com/invopop/gobl)** [![GitHub stars](https://img.shields.io/github/stars/invopop/gobl?style=social&color=white)](https://github.com/invopop/gobl/stargazers)  
+- **[Invopop (GOBL — Go Business Language)](https://github.com/invopop/gobl)** [![GitHub_Stars](https://img.shields.io/github/stars/invopop/gobl?style=social&color=white)](https://github.com/invopop/gobl/stargazers)  
   Open-source Go library and schema engine for building, validating, signing, and converting structured digital tax invoices across global e-invoicing regimes (PEPPOL, Facturae, CFDI, ZATCA).
 
-- **[OpenFisca](https://github.com/openfisca/openfisca-core)** [![GitHub stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
+- **[OpenFisca](https://github.com/openfisca/openfisca-core)** [![GitHub_Stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
   Versatile open-source rules engine allowing enterprises, researchers, and governments to model corporate and statutory tax legislation as version-controlled, testable Python code.
 
-- **[Tryton](https://github.com/tryton/tryton)** [![GitHub stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers)  
+- **[Tryton](https://github.com/tryton/tryton)** [![GitHub_Stars](https://img.shields.io/github/stars/tryton/tryton?style=social&color=white)](https://github.com/tryton/tryton/stargazers)  
   Three-tier open-source enterprise platform offering strict double-entry general ledger accounting, multi-jurisdiction tax rules, reverse-charge VAT, and statutory tax reports.
 
-- **[phive (Peppol & XRechnung Validators)](https://github.com/phax/phive)** [![GitHub stars](https://img.shields.io/github/stars/phax/phive?style=social&color=white)](https://github.com/phax/phive/stargazers)  
+- **[phive (Peppol & XRechnung Validators)](https://github.com/phax/phive)** [![GitHub_Stars](https://img.shields.io/github/stars/phax/phive?style=social&color=white)](https://github.com/phax/phive/stargazers)  
   Open-source Java validation engine verifying UBL, CII, PEPPOL BIS, and EN 16931 electronic tax invoices against official Schematron and XSD government rules.
 
 **Frameworks for building custom systems**: Combine **ERPNext / Odoo** (multi-entity general ledger & indirect tax engine), **Invopop GOBL** (structured e-invoicing), **dbt + Grist** (reconciled ASC 740 / CbCR tax workpapers), **Paperless-ngx** (exemption certificate & audit vault), and **Apache Superset / Metabase** (nexus & ETR analytics) for a transparent, sovereign Corporate Tax & Compliance stack.
