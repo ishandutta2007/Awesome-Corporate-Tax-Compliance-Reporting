@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Cloud EPM Tax Reporting](https://oracle.com)**  
-
-  Enterprise tax provision and reporting cloud automating ASC 740 / IAS 12 tax accounting, OECD Pillar Two / Country-by-Country Reporting (CbCR), and ERP general ledger integration.
-
-
-
-- **[Thomson Reuters ONESOURCE](https://thomsonreuters.com)**  
-
-  Global corporate tax compliance suite uniting direct tax provision, indirect tax determination, transfer pricing, statutory reporting, and global e-invoicing.
-
-
-
-- **[Vertex](https://vertexinc.com)**  
-
-  Enterprise indirect tax determination, exemption certificate management, and global VAT/GST/sales tax compliance platform for complex ERP and omnichannel commerce architectures.
-
-
-
-- **[Avalara](https://avalara.com)**  
-
-  Cloud-native automated tax compliance suite covering real-time sales tax, VAT/GST calculation, cross-border customs duties, exemption certificates, and automated return filing.
-
-
-
-- **[Sovos](https://sovos.com)**  
-
-  Global tax compliance and continuous transaction control (CTC) e-invoicing platform supporting real-time government mandates, VAT reporting, and 1099/withholding filings.
-
-
-
-- **[Wolters Kluwer CCH Axcess Tax](https://cchaxcess.com)**  
-
-  Cloud-native corporate tax preparation, compliance, and audit workpaper suite built for enterprise tax departments and accounting firms.
-
-
-
-- **[Longview Tax (by insightsoftware)](https://insightsoftware.com)**  
-
-  Connected corporate tax provision, transfer pricing, and operational tax analytics platform built on a unified multi-entity financial data model.
-
-
-
-- **[Bloomberg Tax Workpapers & Provision](https://bloombergtax.com)**  
-
-  Enterprise tax research, automated tax workpapers, fixed-asset depreciation, and ASC 740 provision software backed by authoritative tax intelligence.
-
-
-
-- **[Anrok](https://anrok.com)**  
-
-  Global sales tax, VAT, and GST compliance platform purpose-built for SaaS, digital goods, and usage-based software companies tracking economic nexus worldwide.
-
-
-
-- **[TaxJar (by Stripe)](https://taxjar.com)**  
-
-  Automated sales tax calculation, economic nexus tracking, multi-channel transaction aggregation, and AutoFile return submission for e-commerce and cloud platforms.
+| Product | Description | Company Size (Revenue / Valuation) | Pricing (Starting Tier) | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Oracle Cloud EPM Tax Reporting](https://oracle.com)** | Enterprise tax provision and reporting cloud automating ASC 740 / IAS 12 tax accounting, OECD Pillar Two / Country-by-Country Reporting (CbCR), and ERP general ledger integration. | ~$53B+ annual revenue (Oracle Corp., public) | **$250/user/month** (EPM Standard Edition); **$500/user/month** (EPM Enterprise Edition) | No self-service EPM free trial; OCI Free Tier offers $300 in cloud credits for 30 days, and EPM requires a sales-led Proof of Concept (PoC). |
+| **[Bloomberg Tax Workpapers & Provision](https://bloombergtax.com)** | Enterprise tax research, automated tax workpapers, fixed-asset depreciation, and ASC 740 provision software backed by authoritative tax intelligence. | ~$12.5B+ annual revenue (Bloomberg L.P., private) | **$2,200/year** (Small CPA Firm bundle for <10 employees); enterprise modules custom-quoted | No self-service free trial for core provision/research suites; limited API sandbox evaluation available via sales demo. |
+| **[Thomson Reuters ONESOURCE](https://thomsonreuters.com)** | Global corporate tax compliance suite uniting direct tax provision, indirect tax determination, transfer pricing, statutory reporting, and global e-invoicing. | ~$7.2B annual revenue (Thomson Reuters, public) | **$10,000+/year** (custom-quoted per module, transaction volume, and seats) | No free trial for core ONESOURCE suite; **30-day free trial** available for select Global Trade / Analyzer Suite tools. |
+| **[Wolters Kluwer CCH Axcess Tax](https://cchaxcess.com)** | Cloud-native corporate tax preparation, compliance, and audit workpaper suite built for enterprise tax departments and accounting firms. | ~$6.9B annual revenue (€6.1B, Wolters Kluwer, public) | **$2,814/year** (Tax Essentials 100 package covering 100 tax return authorizations) | No free trial or free tier; requires direct eStore package purchase or sales contract. |
+| **[Avalara](https://avalara.com)** | Cloud-native automated tax compliance suite covering real-time sales tax, VAT/GST calculation, cross-border customs duties, exemption certificates, and automated return filing. | **$8.4B** acquisition valuation (Vista Equity Partners; ~$789M+ ARR) | **$79/month per state** (Avalara Select Core Compliance, <$50M revenue); **$69/month per state** with SST ($0 in qualifying SST states) | **90-day developer trial** for AvaTax API (rate-limited, no credit card required, excludes managed filing). |
+| **[Longview Tax (by insightsoftware)](https://insightsoftware.com)** | Connected corporate tax provision, transfer pricing, and operational tax analytics platform built on a unified multi-entity financial data model. | **~$4B** valuation (~$450M–$600M est. ARR, insightsoftware) | **$20,000+/year** (custom-quoted based on deployment, modules, and user seats) | No self-service free trial or free tier; custom sandbox preview available via sales demo. |
+| **[Vertex](https://vertexinc.com)** | Enterprise indirect tax determination, exemption certificate management, and global VAT/GST/sales tax compliance platform for complex ERP and omnichannel commerce architectures. | ~$600M+ annual revenue (Vertex Inc., NASDAQ: VERX) | **$5,000/year** (baseline entry estimate for smaller implementations; scales with transaction volume) | No free trial or free tier; requires sales-led demonstration or Proof of Concept (PoC). |
+| **[TaxJar (by Stripe)](https://taxjar.com)** | Automated sales tax calculation, economic nexus tracking, multi-channel transaction aggregation, and AutoFile return submission for e-commerce and cloud platforms. | **$850M–$900M** acquisition by Stripe (Stripe ~$70B+ valuation) | **$39/month** (Starter, up to 200 orders/month); **$99/month** (Professional, up to 200 orders/API calls) | **30-day free trial** (no credit card required; imports last 60 days of sales data for nexus insights). |
+| **[Anrok](https://anrok.com)** | Global sales tax, VAT, and GST compliance platform purpose-built for SaaS, digital goods, and usage-based software companies tracking economic nexus worldwide. | **$525M** valuation (Series C, Oct 2025) | **$100/market/month** or **$499/month** (Starter for startups <$5M ARR) | No permanent free tier; early-stage exposure monitoring / demo available via sales. |
+| **[Sovos](https://sovos.com)** | Global tax compliance and continuous transaction control (CTC) e-invoicing platform supporting real-time government mandates, VAT reporting, and 1099/withholding filings. | ~$350M–$500M+ est. ARR (private equity backed by Hg) | **$15,000–$25,000+/year** (standard business deployments; scales with jurisdictions and volume) | No free trial or freemium tier; evaluation via sales-led demo and custom PoC. |
 
 
 
