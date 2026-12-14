@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320" role="img" aria-label="Awesome Corporate Tax &amp; Compliance Reporting">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="50%" stop-color="#111c33"/>
+      <stop offset="100%" stop-color="#0d1b2a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" opacity="0.55"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="90" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;270;220" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="90;120;90" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="230" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="14s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="230;190;230" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Data Flow Lines (Background) -->
+  <path d="M 40 265 Q 300 220 600 260 T 1160 240" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="8 8" opacity="0.35">
+    <animate attributeName="stroke-dashoffset" from="0" to="-64" dur="4s" repeatCount="indefinite"/>
+  </path>
+  <path d="M 40 55 Q 350 90 700 45 T 1160 65" fill="none" stroke="#34d399" stroke-width="1.5" stroke-dasharray="6 10" opacity="0.3">
+    <animate attributeName="stroke-dashoffset" from="0" to="64" dur="5s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Subtle Animated Corner Pills (Kept away from center title/subtitle) -->
+  <g opacity="0.85">
+    <rect x="48" y="34" width="132" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
+    <text x="114" y="52" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#7dd3fc" text-anchor="middle">ASC 740 / IAS 12</text>
+
+    <rect x="196" y="34" width="128" height="28" rx="14" fill="#1e293b" stroke="#818cf8" stroke-width="1"/>
+    <text x="260" y="52" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#a5b4fc" text-anchor="middle">Pillar Two / CbCR</text>
+
+    <rect x="890" y="34" width="124" height="28" rx="14" fill="#1e293b" stroke="#34d399" stroke-width="1"/>
+    <text x="952" y="52" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#6ee7b7" text-anchor="middle">VAT / GST / Sales</text>
+
+    <rect x="1028" y="34" width="124" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
+    <text x="1090" y="52" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#7dd3fc" text-anchor="middle">PEPPOL / ZATCA</text>
+  </g>
+
+  <!-- Foreground Title & Subtitle Backdrop for Guaranteed Readability -->
+  <rect x="90" y="92" width="1020" height="142" rx="14" fill="#0b1220" fill-opacity="0.72" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Foreground Title -->
+  <text x="600" y="148" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="36" font-weight="800" fill="#f8fafc" text-anchor="middle" letter-spacing="-0.5">
+    Awesome Corporate Tax &amp; Compliance Reporting
+  </text>
+
+  <!-- Accent Divider -->
+  <rect x="440" y="166" width="320" height="4" rx="2" fill="url(#accentGrad)">
+    <animate attributeName="width" values="280;340;280" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="460;430;460" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Foreground Subtitle -->
+  <text x="600" y="202" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17" font-weight="500" fill="#cbd5e1" text-anchor="middle">
+    Curated List of SaaS Platforms &amp; Open-Source GitHub Projects
+  </text>
+
+  <!-- Bottom Tagline -->
+  <text x="600" y="285" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#94a3b8" text-anchor="middle">
+    Direct Tax Provision • Global Indirect Tax • E-Invoicing • Statutory Audit Workpapers
+  </text>
+</svg>
